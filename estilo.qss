@@ -1,0 +1,84 @@
+/* ===== Paleta dorada =====
+   Fondo #FAF7F2 · tarjetas #FFFFFF/#FFFDF9 borde #E8DEC8
+   Dorado #C59B27 (hover #B08618) · dorado oscuro #8C6A12 · texto #231F1E
+   Alerta: fondo #FDF2F2 · borde #D9534F · texto #A93226 */
+
+QMainWindow, QDialog, QStackedWidget > QWidget { background: #FAF7F2; }
+QWidget { color: #231F1E; font-size: 14px; }
+QLabel { background: transparent; }
+
+/* ---- Textos ---- */
+QLabel[variant="titulo"]   { font-family: Georgia, "Times New Roman", serif; font-size: 20px; font-weight: 600; }
+QLabel[variant="hero"]     { font-family: Georgia, "Times New Roman", serif; font-size: 28px; font-weight: 600; }
+QLabel[variant="subtitulo"]{ font-family: Georgia, "Times New Roman", serif; font-size: 17px; font-weight: 600; margin-top: 6px; }
+QLabel[variant="suave"]    { color: #6F665C; }
+QLabel[variant="caption"]  { color: #8C6A12; font-weight: 600; font-size: 13px; }
+QLabel[variant="error"]    { color: #A93226; }
+QLabel[variant="precio"]   { font-family: Georgia, "Times New Roman", serif; font-size: 26px; font-weight: 600; color: #8C6A12; }
+QLabel[variant="logo"]     { font-size: 34px; color: #8C6A12; background: #F6EDD3; border: 1.5px solid #C59B27; border-radius: 34px; min-width: 68px; max-width: 68px; min-height: 68px; max-height: 68px; }
+QLabel[variant="check"]    { font-size: 40px; color: #231F1E; background: #C59B27; border-radius: 40px; min-width: 80px; max-width: 80px; min-height: 80px; max-height: 80px; }
+QLabel[variant="alert_titulo"] { color: #A93226; font-weight: 700; font-size: 15px; }
+
+/* ---- Tarjetas ---- */
+QFrame[variant="card"]  { background: #FFFFFF; border: 1px solid #E8DEC8; border-radius: 14px; }
+QFrame[variant="card"] QLabel, QFrame[variant="card"] QRadioButton { background: transparent; border: none; }
+QFrame[variant="alert"] { background: #FDF2F2; border: 1.5px solid #D9534F; border-radius: 14px; }
+QFrame[variant="alert"] QLabel { background: transparent; border: none; }
+
+/* ---- Botones ---- */
+QPushButton { border-radius: 14px; font-size: 15px; font-weight: 600; padding: 0 18px; }
+QPushButton[variant="primary"] { background: #C59B27; color: #231F1E; border: none; }
+QPushButton[variant="primary"]:hover { background: #B08618; }
+QPushButton[variant="primary"]:pressed { background: #8C6A12; color: #FFFFFF; }
+QPushButton[variant="primary"]:disabled { background: #E9E2D2; color: #9A917F; }
+QPushButton[variant="secundario"] { background: transparent; color: #8C6A12; border: 1.5px solid #C59B27; }
+QPushButton[variant="secundario"]:hover { background: #F6EDD3; }
+QPushButton[variant="peligro"] { background: transparent; color: #A93226; border: 1.5px solid #D9534F; }
+QPushButton[variant="peligro"]:hover { background: #FDF2F2; }
+QPushButton[variant="peligro"]:disabled { color: #BDB4A3; border-color: #E8DEC8; }
+QPushButton[variant="link"] { background: transparent; color: #8C6A12; border: none; font-weight: 500; font-size: 13px; text-decoration: underline; }
+QPushButton[variant="back"] { background: #FFFFFF; color: #8C6A12; border: 1px solid #E8DEC8; border-radius: 22px; font-size: 22px; padding: 0; }
+QPushButton[variant="back"]:hover { background: #F6EDD3; }
+QPushButton[variant="servicio"] { background: #FFFFFF; color: #231F1E; border: 1px solid #E8DEC8; text-align: left; padding: 0 20px; font-size: 15px; }
+QPushButton[variant="servicio"]:hover { border: 1.5px solid #C59B27; background: #FFFDF9; }
+
+/* ---- Campos ---- */
+QLineEdit, QSpinBox, QComboBox { background: #FFFDF9; border: 1.5px solid #E8DEC8; border-radius: 14px; padding: 0 12px; selection-background-color: #C59B27; selection-color: #231F1E; }
+QLineEdit:focus, QSpinBox:focus, QComboBox:focus { border: 1.5px solid #C59B27; }
+QComboBox QAbstractItemView { background: #FFFFFF; border: 1px solid #E8DEC8; selection-background-color: #F6EDD3; selection-color: #231F1E; }
+
+/* ---- Radio ---- */
+QRadioButton { font-size: 16px; font-weight: 600; spacing: 10px; }
+QRadioButton::indicator { width: 18px; height: 18px; border-radius: 10px; border: 2px solid #C59B27; background: #FFFFFF; }
+QRadioButton::indicator:checked { background: qradialgradient(cx:.5, cy:.5, radius:.5, fx:.5, fy:.5, stop:0 #C59B27, stop:.55 #C59B27, stop:.6 #FFFFFF, stop:1 #FFFFFF); }
+
+/* ---- Listas (horarios, tintes) ---- */
+QListWidget { background: #FFFFFF; border: 1px solid #E8DEC8; border-radius: 14px; padding: 6px; outline: 0; }
+QListWidget::item { border: 1.5px solid #E8DEC8; border-radius: 10px; padding: 8px; margin: 3px; background: #FFFFFF; }
+QListWidget::item:hover { border-color: #C59B27; }
+QListWidget::item:selected { background: #F6EDD3; border: 2px solid #C59B27; color: #231F1E; }
+QListWidget::item:disabled { background: #F1ECE0; color: #A89F8D; border-color: #EDE6D6; }
+QListWidget[variant="alert"] { background: transparent; border: none; color: #A93226; }
+QListWidget[variant="alert"]::item { border: none; background: transparent; color: #A93226; padding: 2px; margin: 0; }
+
+/* ---- Tablas ---- */
+QTableWidget { background: #FFFDF9; alternate-background-color: #FAF7F2; border: 1px solid #E8DEC8; border-radius: 14px; gridline-color: #EFE7D3; selection-background-color: #F6EDD3; selection-color: #231F1E; }
+QTableWidget::item { padding: 4px 8px; }
+QHeaderView::section { background: #F6EDD3; color: #8C6A12; font-weight: 700; border: none; border-bottom: 1.5px solid #E8DEC8; padding: 8px; }
+
+/* ---- Calendario ---- */
+QCalendarWidget { background: #FFFFFF; border: 1px solid #E8DEC8; border-radius: 14px; }
+QCalendarWidget QWidget#qt_calendar_navigationbar { background: #FFFDF9; border-bottom: 1px solid #E8DEC8; }
+QCalendarWidget QToolButton { background: transparent; color: #8C6A12; font-weight: 700; border: none; padding: 4px 10px; border-radius: 8px; }
+QCalendarWidget QToolButton:hover { background: #F6EDD3; }
+QCalendarWidget QSpinBox { background: #FFFFFF; }
+QCalendarWidget QAbstractItemView:enabled { background: #FFFFFF; color: #231F1E; selection-background-color: #C59B27; selection-color: #231F1E; }
+QCalendarWidget QAbstractItemView:disabled { color: #BDB4A3; }
+
+/* ---- Barras y mensajes ---- */
+QScrollBar:vertical { background: transparent; width: 10px; }
+QScrollBar::handle:vertical { background: #E0D3B0; border-radius: 5px; min-height: 24px; }
+QScrollBar::add-line, QScrollBar::sub-line { height: 0; width: 0; }
+QMessageBox, QInputDialog { background: #FAF7F2; }
+QMessageBox QPushButton, QInputDialog QPushButton { min-width: 90px; min-height: 34px; background: #C59B27; color: #231F1E; border: none; }
+QMessageBox QPushButton:hover, QInputDialog QPushButton:hover { background: #B08618; }
